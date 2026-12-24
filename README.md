@@ -1,31 +1,25 @@
 # Wasim Jalali
 
-I'm an Applied AI Engineer in Kaiserslautern, Germany. I build AI agents and tools.
+Applied AI Engineer in Germany. I build AI agents that work with a company's real tools and documents.
 
-I built 10+ internal AI tools at Nature Heart (an estimated 100+ hours saved over 4.5 months) and publish my test numbers at [wasimjalali.com/writings](https://wasimjalali.com/writings/).
+## [Inhouse](https://github.com/Useful-Build/inhouse)
 
-## Try it
+An internal AI agent connected to the tools a company runs on, such as Shopify, Slack and ShipBob. It finds problems, prepares the fix and asks for approval before it acts. Each company gets its own deployment.
 
-- [Inhouse interactive demo](https://demo.usefulbuild.com)
-- [Useful Brain interactive demo](https://brain.usefulbuild.com)
+**[Try the demo](https://demo.usefulbuild.com)** · TypeScript, React, Cloudflare · Source-available
 
-## Building now
+## [Useful Brain](https://github.com/wasimjalali/useful-brain)
 
-- **[Inhouse](https://github.com/Useful-Build/inhouse)**: Internal AI agent connected to every tool a company uses, run on each company's own infrastructure.
+A production-grade knowledge agent that answers from company documents and cites every claim. People only get answers from documents they're allowed to read, and it refuses when the evidence isn't there. It scored 118 of 120 (98.3%) on a locked test set, with zero access leaks.
 
-## Open source
+**[Try the demo](https://brain.usefulbuild.com)** · Hybrid search, reranking, evals · MIT
 
-- **[Useful Brain](https://github.com/wasimjalali/useful-brain)**: Answers questions from your company's documents and shows the source.
-- **[Useful Apply](https://github.com/wasimjalali/usefulapply)**: Wrote tailored job applications in under 90 seconds. Shut down.
-- **[Useful Bot](https://github.com/wasimjalali/useful-bot)**: Mac app for AI assistants, each with one job, on your AI plan.
-- **[Useful Voice](https://github.com/wasimjalali/useful-voice)**: Mac and Windows dictation: tap a key, speak and text appears.
+## [ui-base](https://github.com/Useful-Build/ui-base)
 
-## Tools
+The design foundation both apps share: 43 restyled shadcn/ui components, design tokens and a visual regression suite.
 
-- **[Skill Scanner](https://github.com/wasimjalali/skill-scanner)**: Reviews an agent skill before you install it.
-- **[Design Craft](https://github.com/wasimjalali/design-craft)**: Design rules for interfaces built by AI agents.
-- **[Premium UI Pass](https://github.com/wasimjalali/premium-ui-pass)**: Visual polish pass for an existing app.
-- **[Prompt Optimizer](https://github.com/wasimjalali/prompt-optimizer)**: Turns a rough prompt into one a model can run.
-- **[Pulse](https://github.com/wasimjalali/pulse)**: Shows your absence.io hours in Chrome and reminds you to clock out.
+## Background
+
+I built 10+ internal AI tools at Nature Heart, saving an estimated 100+ hours over 4.5 months.
 
 [Website](https://wasimjalali.com) · [Writings](https://wasimjalali.com/writings/) · [LinkedIn](https://www.linkedin.com/in/wasimjalali) · [Useful Build](https://usefulbuild.com)
